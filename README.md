@@ -1,5 +1,5 @@
 # Punch_Hero (Moved)
 
-All patches from this repository have been consolidated into **[REP-Julian/Last-Extracted](https://github.com/REP-Julian/Last-Extracted)**.
+All patches from this repository have been consolidated into **[REP-Julian/Morphe-Patches](https://github.com/REP-Julian/Morphe-Patches)**.
 
-- Consolidated patches & base 64-bit APK (`punch-hero-1-3-8-arm64.apk`): https://github.com/REP-Julian/Last-Extracted/releases/tag/v1.1.0
+- Consolidated patches & base 64-bit Punch Hero APK: https://github.com/REP-Julian/Morphe-Patches/releases/tag/v1.1.0
