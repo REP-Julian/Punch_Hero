@@ -1,10 +1,11 @@
 {
+  "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
   "version": "1.0.10",
   "patches": [
     {
-      "name": "Punch Hero | Zero Cost Shop & Upgrades",
-      "description": "Forces all ShopItemInfo coin and star prices to 0.",
-      "default": true,
+      "name": "Punch Hero | Unlock All Arcade Boxers",
+      "description": "Unlocks all Arcade Mode opponents immediately.",
+      "default": false,
       "category": null,
       "compatiblePackages": [
         {
@@ -13,7 +14,7 @@
           "description": null,
           "apkFileType": "APK",
           "appIconColor": "#99CC00",
-          "signatures": [],
+          "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
@@ -40,7 +41,7 @@
           "description": null,
           "apkFileType": "APK",
           "appIconColor": "#99CC00",
-          "signatures": [],
+          "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
@@ -56,9 +57,9 @@
       "options": []
     },
     {
-      "name": "Punch Hero | Unlock All Arcade Boxers",
-      "description": "Unlocks all Arcade Mode opponents immediately.",
-      "default": false,
+      "name": "Punch Hero | Zero Cost Shop & Upgrades",
+      "description": "Forces all ShopItemInfo coin and star prices to 0.",
+      "default": true,
       "category": null,
       "compatiblePackages": [
         {
@@ -67,7 +68,7 @@
           "description": null,
           "apkFileType": "APK",
           "appIconColor": "#99CC00",
-          "signatures": [],
+          "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {

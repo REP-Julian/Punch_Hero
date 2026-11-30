@@ -1,4 +1,4 @@
-rootProject.name = "Last-Extracted"
+rootProject.name = "Punch_Hero"
 
 pluginManagement {
     repositories {

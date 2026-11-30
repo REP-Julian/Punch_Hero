@@ -1,5 +1,7 @@
 .gradle/
 .kotlin/
 build/
+patches/build/
+node_modules/
 *.apk
 *.idsig
