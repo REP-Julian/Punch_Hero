@@ -10,5 +10,7 @@ Morphe patches for **Punch Hero** (`com.gamevil.punchhero.glo` v1.3.8, `arm64-v8
 
 ## Release Assets
 
+> **Note:** The unpatched 64-bit (`arm64-v8a`) APK (`punch-hero-1-3-8-arm64.apk`) is attached directly to the [v1.0.10 GitHub Release](https://github.com/REP-Julian/Punch_Hero/releases/tag/v1.0.10) because the original Punch Hero APK was 32-bit (`armeabi-v7a`) and had to be converted to 64-bit (`arm64-v8a`) for modern devices and these patches.
+
 - `patches-1.0.10.mpp` — Compiled Morphe patches bundle.
 - `punch-hero-1-3-8-arm64.apk` — Unpatched, signed 64-bit (`arm64-v8a`) base APK.
